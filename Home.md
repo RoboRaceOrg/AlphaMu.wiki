@@ -9,7 +9,7 @@ Welcome to the AlphaMu wiki!
 1. Extrace the zip contents onto your PC.
 1. Open xLoader
 1. Browse the HEX File from RoboracerAlphaMu™/RoboracerAlphaMu™.ino.hex
-1. Select the device E.g. In case of Arduino Uno, it's ATmega328
+1. Select the device E.g. In case of Roboracer Alpha™, it's ATmega328
 1. Select COM Port
 1. Select right baud rate in case of Arduino Uno it's 115200
 1. Finally hit Upload Button
