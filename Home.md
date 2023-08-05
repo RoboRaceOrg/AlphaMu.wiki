@@ -5,7 +5,7 @@ Welcome to the AlphaMu wiki!
 
 ### The following steps will help us to upload HEX file on our Roboracer Alpha (Arduino Uno).
 
-1. Download the firmware as a zip file from:- [Roboracer Alpha Mu™ Firmware repository](https://github.com/RoboRaceOrg/AlphaMu)]
+1. Download the firmware as a zip file from:- [Roboracer Alpha Mu™ Firmware repository](https://github.com/RoboRaceOrg/AlphaMu)
 1. Extrace the zip contents onto your PC.
 1. Open xLoader
 1. Browse the HEX File from RoboracerAlphaMu™/RoboracerAlphaMu™.ino.hex
