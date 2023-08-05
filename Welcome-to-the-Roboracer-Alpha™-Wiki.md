@@ -1,4 +1,3 @@
-Welcome to the AlphaMu wiki!
 
 ## How to Upload Hex File to Roboracer Alpha microcontroller Using xLoader
 
