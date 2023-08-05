@@ -14,4 +14,3 @@ Welcome to the AlphaMu wiki!
 1. Select right baud rate in case of Arduino Uno it's 115200
 1. Finally hit Upload Button
 
-![xloader_atmega328](https://github.com/RoboRaceOrg/AlphaMu/assets/139197095/cad88d35-8507-4119-acef-82d50efcbf7d)
