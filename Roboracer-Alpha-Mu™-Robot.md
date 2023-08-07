@@ -6,3 +6,6 @@ Table shows how the PINs between the Roboracer Alpha™  and the components are 
 
 ![image](https://github.com/RoboRaceOrg/AlphaMu/assets/139197095/1c7d4a37-b375-49aa-ab33-b4b5d5af4adc)
 
+
+![image](https://github.com/RoboRaceOrg/AlphaMu/assets/139197095/078d5cda-4045-4fde-80cc-a6ac7f71c70e)
+
