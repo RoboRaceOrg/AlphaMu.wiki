@@ -1,6 +1,6 @@
 ## Pins used by Alpha Mu™ Robot.
 
-Table shows how the PINs between the Roboracer Alpha™  and the components are wired up for Roboracer Alpha Mu™. 
+Table shows how the PINs between the Roboracer Alpha™  and the components are wired up for Roboracer Alpha Mu™. Pins 4 to 9 are all set as outputs from the Roboracer Alpha™ Arduino UNO R3 board.
 
 ![image](https://github.com/RoboRaceOrg/AlphaMu/assets/139197095/0f006b04-1c1d-4358-9877-a945dc2fe464)
 
