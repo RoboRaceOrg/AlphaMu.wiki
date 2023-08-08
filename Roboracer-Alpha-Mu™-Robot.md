@@ -16,26 +16,26 @@ Download the [Roboracer Alpha Mu™ Firmware](https://github.com/RoboRaceOrg/Alp
 
 
 ## To  Test  Left Wheel
-Connect your Roboracer Alpha to a available USB socket.
-Open xLoader
-Browse the HEX File from Roboracer Alpha Mu™ LeftWheelTest folder. The file is called:- RoboracerAlphaMu™LeftWheelTest.ino.hex
-Select the device E.g. In case of Arduino Uno, it's ATmega328
-Select COM Port
-Select right baud rate in case of Arduino Uno it's 115200
-Finally hit Upload Button
-Unplug  Roboracer Alpha from your computer's USB socket.
-Insert batteries into the battery pack.
-The left wheel of Roboracer Alpha Mu now should move forward and then backwards.  If it does not move forward but backwards, you will need to swap the positive and negative wires around on the L298N motor driver board.
+1. Connect your Roboracer Alpha to a available USB socket.
+1. Open xLoader
+1. Browse the HEX File from Roboracer Alpha Mu™ LeftWheelTest folder. The file is called:- RoboracerAlphaMu™LeftWheelTest.ino.hex
+1. Select the device E.g. In case of Arduino Uno, it's ATmega328
+1. Select COM Port
+1. Select right baud rate in case of Arduino Uno it's 115200
+1. Finally hit Upload Button
+1. Unplug  Roboracer Alpha from your computer's USB socket.
+1. Insert batteries into the battery pack.
+1. The left wheel of Roboracer Alpha Mu now should move forward and then backwards.  If it does not move forward but backwards, you will need to swap the positive and negative wires around on the L298N motor driver board.
 
 ## To  Test  Right Wheel
-Connect your Roboracer Alpha Arduino to a available USB socket.
-Open xLoader
-Browse the HEX File from Roboracer Alpha Mu™RightWheelTest folder. The file is called:- RoboracerAlphaMu™RightWheelTest.ino.hex
-Select the device E.g. In case of Arduino Uno, it's ATmega328
-Select COM Port
-Select right baud rate in case of Arduino Uno it's 115200
-Finally hit Upload Button
-Unplug  Roboracer Alpha from your computer's USB socket.
-Insert batteries into the battery pack.
-The right wheel of Roboracer Alpha Mu now should move forward and then backwards.  If it does not move forward but backwards, you will need to swap the positive and negative wires around on the L298N motor driver board.
+1. Connect your Roboracer Alpha Arduino to a available USB socket.
+1. Open xLoader
+1. Browse the HEX File from Roboracer Alpha Mu™RightWheelTest folder. The file is called:- RoboracerAlphaMu™RightWheelTest.ino.hex
+1. Select the device E.g. In case of Arduino Uno, it's ATmega328
+1. Select COM Port
+1. Select right baud rate in case of Arduino Uno it's 115200
+1. Finally hit Upload Button
+1. Unplug  Roboracer Alpha from your computer's USB socket.
+1. Insert batteries into the battery pack.
+1. The right wheel of Roboracer Alpha Mu now should move forward and then backwards.  If it does not move forward but backwards, you will need to swap the positive and negative wires around on the L298N motor driver board.
 
