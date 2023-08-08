@@ -9,3 +9,33 @@ Table shows how the PINs between the Roboracer Alpha™  and the components are 
 
 ![image](https://github.com/RoboRaceOrg/AlphaMu/assets/139197095/078d5cda-4045-4fde-80cc-a6ac7f71c70e)
 
+
+# Testing Your Roboracer Alpha Mu™
+You can test the wiring of the Roboracer Alpha Mu by downloading the [Roboracer Alpha Mu™ Firmware](https://github.com/RoboRaceOrg/AlphaMu) and uploading the Roboracer Alpha Mu™LeftWheelTest.ino.hex and Roboracer Alpha Mu™LeftWheelTest.ino.hex files onto the Arduino Roboracer Alpha.
+Download the [Roboracer Alpha Mu™ Firmware](https://github.com/RoboRaceOrg/AlphaMu) as a zip file and extract its contents into a folder on your computer.  Use xLoader to upload the required file to test the wheel movements.
+
+
+## To  Test  Left Wheel
+Connect your Roboracer Alpha to a available USB socket.
+Open xLoader
+Browse the HEX File from Roboracer Alpha Mu™ LeftWheelTest folder. The file is called:- RoboracerAlphaMu™LeftWheelTest.ino.hex
+Select the device E.g. In case of Arduino Uno, it's ATmega328
+Select COM Port
+Select right baud rate in case of Arduino Uno it's 115200
+Finally hit Upload Button
+Unplug  Roboracer Alpha from your computer's USB socket.
+Insert batteries into the battery pack.
+The left wheel of Roboracer Alpha Mu now should move forward and then backwards.  If it does not move forward but backwards, you will need to swap the positive and negative wires around on the L298N motor driver board.
+
+## To  Test  Right Wheel
+Connect your Roboracer Alpha Arduino to a available USB socket.
+Open xLoader
+Browse the HEX File from Roboracer Alpha Mu™RightWheelTest folder. The file is called:- RoboracerAlphaMu™RightWheelTest.ino.hex
+Select the device E.g. In case of Arduino Uno, it's ATmega328
+Select COM Port
+Select right baud rate in case of Arduino Uno it's 115200
+Finally hit Upload Button
+Unplug  Roboracer Alpha from your computer's USB socket.
+Insert batteries into the battery pack.
+The right wheel of Roboracer Alpha Mu now should move forward and then backwards.  If it does not move forward but backwards, you will need to swap the positive and negative wires around on the L298N motor driver board.
+
