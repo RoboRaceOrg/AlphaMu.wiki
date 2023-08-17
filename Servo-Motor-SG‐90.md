@@ -2,6 +2,19 @@
 ![Servo-Motor-Wires](https://github.com/RoboRaceOrg/AlphaMu/assets/139197095/b9c19c15-863c-4e5b-baca-deafdc606c91)
 
 ## Servo Motor Wire Configuration
+<html>
+<body>
+<!--StartFragment-->
+
+Wire Number | Wire Colour | Description
+-- | -- | --
+1 | Brown | Ground wire connected to the ground of system
+2 | Red | Powers the motor typically +5V is used
+3 | Orange | PWM signal is given in through this wire to drive the motor
+
+<!--EndFragment-->
+</body>
+</html>
 
 ## TowerPro SG-90 Features
 Operating Voltage is +5V typically
